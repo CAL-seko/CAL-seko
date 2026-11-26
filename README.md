@@ -87,3 +87,7 @@
 | Infra             | AWS (S3, CloudFront, CloudWatch, WAF), Docker          |
 | Tools             | GitHub, Laravel Boost                                  |
 | AI Tools          | Claude Code, Codex                                     |
+
+### 草生やし具合
+<img width="928" height="217" alt="image" src="https://github.com/user-attachments/assets/77d77134-a37b-4676-a658-3e6b0cf49ace" />
+<img width="908" height="220" alt="image" src="https://github.com/user-attachments/assets/0c398080-589d-483a-b8ad-22868471ea6d" />
